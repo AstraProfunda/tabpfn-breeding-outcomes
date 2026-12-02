@@ -1,0 +1,9 @@
+*.xlsx
+*.ckpt
+*.pt
+__pycache__/
+.venv/
+models/
+data/
+results*/
+demo*/

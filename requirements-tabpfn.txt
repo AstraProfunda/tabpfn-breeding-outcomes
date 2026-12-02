@@ -1,0 +1,7 @@
+-r requirements.txt
+tabpfn==2.2.1
+tabpfn-common-utils==0.2.23
+einops==0.8.2
+huggingface-hub==0.36.2
+pydantic==2.13.4
+pydantic-settings==2.15.0
