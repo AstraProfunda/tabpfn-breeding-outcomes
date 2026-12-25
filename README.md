@@ -2,6 +2,8 @@
 
 **Research software and spatial holdout benchmark · Nuoyan Xu · v1.0.0**
 
+**Archived release DOI:** [10.5281/zenodo.25619082](https://doi.org/10.5281/zenodo.25619082) · [GitHub release v1.0.0](https://github.com/AstraProfunda/tabpfn-breeding-outcomes/releases/tag/v1.0.0)
+
 ## Abstract
 
 Small ecological datasets often contain observations from spatially clustered sites. This benchmark asks whether a pretrained tabular foundation model generalizes to nests at sites withheld from training. Using 84 observed nests across two breeding seasons and ten leave-one-spatial-group-out folds, I compared TabPFN-v2 with regularized logistic and ridge regression and random forests. A two-part prediction model estimates nest success (at least one fledgling) and fledgling count conditional on success; their product gives expected fledgling count per breeding attempt. On the full feature set, random forests had the lowest pooled Brier score (0.015) and all-nest count mean absolute error (0.465 fledglings). TabPFN-v2 had the lowest pooled count error for successful nests (0.470 fledglings), but random forests performed better when each spatial group received equal weight (0.384 versus 0.431). For TabPFN-v2, the concealment-only feature set had the lowest success-prediction Brier score but higher conditional count error than the full feature set. The benchmark illustrates why a tabular foundation model should be tested against strong conventional baselines and evaluated at the spatial group level rather than by randomly splitting individual observations.
@@ -67,7 +69,7 @@ The public repository contains analysis scripts, saved aggregate metrics and a f
 
 If you use this research software or benchmark, please cite it using the [citation metadata](CITATION.cff) and specify the version used.
 
-Xu, N. (2026). *Spatial holdout benchmark for predicting bird breeding outcomes with TabPFN-v2* (v1.0.0) [Research software]. GitHub. https://github.com/AstraProfunda/tabpfn-breeding-outcomes
+Xu, N. (2026). *Spatial holdout benchmark for predicting bird breeding outcomes with TabPFN-v2* (Version 1.0.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25619082
 
 The code is released under the [MIT License](LICENSE). Documentation, figures and published aggregate tables are licensed under [CC BY 4.0](LICENSE-DOCS.md). No license is granted for unpublished observations or third-party model weights.
 
