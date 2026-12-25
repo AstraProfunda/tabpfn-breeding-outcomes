@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this research software or benchmark, please cite this version."
+type: software
+title: "Spatial holdout benchmark for predicting bird breeding outcomes with TabPFN-v2"
+authors:
+  - family-names: Xu
+    given-names: Nuoyan
+version: "1.0.0"
+repository-code: "https://github.com/AstraProfunda/tabpfn-breeding-outcomes"
+url: "https://github.com/AstraProfunda/tabpfn-breeding-outcomes"
+license: MIT
+abstract: >-
+  A spatially grouped benchmark of a pretrained tabular foundation model,
+  regularized regression, and random forests for predicting nest success and
+  fledgling counts using 84 observed nests in ten held-out spatial groups.
+  Includes analysis scripts, aggregate results, and a synthetic workflow
+  example; original nest-level observations are not included. Documentation,
+  figures, and aggregate tables are licensed separately under CC BY 4.0.
+keywords:
+  - tabular foundation models
+  - TabPFN
+  - spatial cross-validation
+  - computational ecology
+  - small-sample prediction
+  - breeding outcomes
